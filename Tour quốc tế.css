@@ -6,7 +6,7 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Time New Roman", sans-serif;
     background: #fff;
     color: #292929;
 }
@@ -102,7 +102,7 @@ body {
 }
 
 .hero-content .slogan {
-    font-family: Georgia, serif;
+    font-family: "Time New Roman", serif;
     font-style: italic;
     font-size: 39px;
     margin-bottom: 0;
@@ -592,4 +592,7 @@ body {
     .footer {
         grid-template-columns: repeat(2, 1fr);
     }
+}
+h1, h2, h3 {
+    font-family: "Times New Roman", serif !important;
 }

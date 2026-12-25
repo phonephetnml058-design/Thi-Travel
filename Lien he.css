@@ -1,4 +1,4 @@
-
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Noto+Serif&display=swap");
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +11,6 @@ body {
     background: #fff;
 }
 
-/* HEADER */
 .header {
     height: 52px;
     display: flex;
@@ -622,4 +621,32 @@ body {
         grid-template-columns: repeat(2, 1fr);
         padding: 30px 15px;
     }
+}
+
+/* ===== BANNER ขนาดใหญ่ ===== */
+.contact-banner {
+    width: 100%;
+    height: 31.5vw;
+    min-height: 320px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-start;
+    padding: 6vw 7vw 0;
+    color: #fff;
+}
+
+.contact-banner .banner-content h1 {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: clamp(30px, 3.7vw, 70px);
+    font-weight: 600;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.45);
+}
+
+.contact-banner .banner-content p {
+    font-family: "Noto Serif", "Times New Roman", serif;
+    font-size: clamp(16px, 2vw, 38px);
+    line-height: 1.35;
+    margin-left: -0.6vw;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
 }

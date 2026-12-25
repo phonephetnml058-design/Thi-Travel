@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -6,40 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TravelGo - Tour trong nước</title>
     <link rel="stylesheet" href="Tour trong nước.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        
+        .tour-info p .fa-star { color: #ffb400; }
+        .social p i { font-size: 22px; margin-right: 14px; }
+    </style>
 </head>
 <body>
 
 <header>
     <div class="logo">
-        <span>✈</span> Travel<span class="orange">Go</span>
+        <span><i class="fa-solid fa-plane-departure"></i></span> Travel<span class="orange">Go</span>
     </div>
 
     <nav class="navbar">
-    <a href="index.html" class="active">
-        <i class="fa-solid fa-house"></i> Trang chủ
-    </a>
-
-    <a href="Tour-trong-nuoc.html">
-        Tour trong nước
-    </a>
-
-    <a href="Tour-quoc-te.html">
-        Tour quốc tế
-    </a>
-
-    <a href="Chi-tiet-tour.html">
-        Chi tiết tour
-    </a>
-
-    <a href="Lien-he.html">
-        Liên hệ
-    </a>
-</nav>
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i> Trang chủ
+        </a>
+        <a href="Tour-trong-nuoc.html" class="active">Tour trong nước</a>
+        <a href="Tour-quoc-te.html">Tour quốc tế</a>
+        <a href="Chi-tiet-tour.html">Chi tiết tour</a>
+        <a href="Lien-he.html">Liên hệ</a>
+    </nav>
 
     <div class="header-right">
-        <span>⌕</span>
-        <span>♙</span>
-        <button>ĐẶT TOUR NGAY</button>
+        <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        <span><i class="fa-regular fa-user"></i></span>
+        <button><i class="fa-solid fa-suitcase-rolling"></i> ĐẶT TOUR NGAY</button>
     </div>
 </header>
 
@@ -57,7 +51,7 @@
     <!-- SEARCH -->
     <div class="search-box">
         <div class="search-item">
-            <span>📍</span>
+            <span><i class="fa-solid fa-location-dot"></i></span>
             <div>
                 <small>Điểm đến yêu thích</small>
                 <select>
@@ -70,7 +64,7 @@
         </div>
 
         <div class="search-item">
-            <span>📅</span>
+            <span><i class="fa-regular fa-calendar-days"></i></span>
             <div>
                 <small>Thời gian đi</small>
                 <select>
@@ -82,7 +76,7 @@
         </div>
 
         <div class="search-item">
-            <span>👥</span>
+            <span><i class="fa-solid fa-user-group"></i></span>
             <div>
                 <small>Số khách</small>
                 <select>
@@ -93,7 +87,7 @@
             </div>
         </div>
 
-        <button class="search-btn">⌕ Tìm kiếm</button>
+        <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Tìm kiếm</button>
     </div>
 </section>
 
@@ -102,14 +96,14 @@
 
     <!-- SIDEBAR -->
     <aside class="sidebar">
-        <h2>📍 Danh mục tour</h2>
+        <h2><i class="fa-solid fa-location-dot"></i> Danh mục tour</h2>
 
-        <a href="#" class="selected">🏔 Miền Bắc</a>
-        <a href="#">🏙 Miền Trung</a>
-        <a href="#">🌴 Miền Nam</a>
-        <a href="#">☀ Tour nghỉ dưỡng</a>
-        <a href="#">📷 Tour khám phá</a>
-        <a href="#">☆ Tour lễ hội</a>
+        <a href="#" class="selected"><i class="fa-solid fa-mountain fa-fw"></i> Miền Bắc</a>
+        <a href="#"><i class="fa-solid fa-city fa-fw"></i> Miền Trung</a>
+        <a href="#"><i class="fa-solid fa-tree fa-fw"></i> Miền Nam</a>
+        <a href="#"><i class="fa-solid fa-umbrella-beach fa-fw"></i> Tour nghỉ dưỡng</a>
+        <a href="#"><i class="fa-solid fa-camera fa-fw"></i> Tour khám phá</a>
+        <a href="#"><i class="fa-solid fa-champagne-glasses fa-fw"></i> Tour lễ hội</a>
     </aside>
 
     <!-- TOUR LIST -->
@@ -126,7 +120,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Hạ Long - Quảng Ninh</h3>
-                    <p>⭐ 5.0 (350 đánh giá) | 🕒 3 ngày 2 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 5.0 (350 đánh giá) | <i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</p>
                     <div class="tour-bottom">
                         <strong>3.200.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -142,7 +136,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Đà Nẵng - Hội An - Bà Nà Hills</h3>
-                    <p>⭐ 4.9 (320 đánh giá) | 🕒 3 ngày 2 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.9 (320 đánh giá) | <i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</p>
                     <div class="tour-bottom">
                         <strong>3.400.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -157,7 +151,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Sapa - Lào Cai</h3>
-                    <p>⭐ 4.8 (280 đánh giá) | 🕒 2 ngày 1 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.8 (280 đánh giá) | <i class="fa-regular fa-clock"></i> 2 ngày 1 đêm</p>
                     <div class="tour-bottom">
                         <strong>2.800.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -172,7 +166,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Ninh Bình - Tràng An</h3>
-                    <p>⭐ 4.9 (250 đánh giá) | 🕒 2 ngày 1 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.9 (250 đánh giá) | <i class="fa-regular fa-clock"></i> 2 ngày 1 đêm</p>
                     <div class="tour-bottom">
                         <strong>2.500.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -187,7 +181,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Phú Quốc - Thiên đường biển đảo</h3>
-                    <p>⭐ 4.9 (500 đánh giá) | 🕒 4 ngày 3 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.9 (500 đánh giá) | <i class="fa-regular fa-clock"></i> 4 ngày 3 đêm</p>
                     <div class="tour-bottom">
                         <strong>5.400.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -202,7 +196,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Đà Lạt - Thành phố ngàn hoa</h3>
-                    <p>⭐ 4.8 (290 đánh giá) | 🕒 3 ngày 2 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.8 (290 đánh giá) | <i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</p>
                     <div class="tour-bottom">
                         <strong>2.900.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -217,7 +211,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Huế - Di sản văn hóa</h3>
-                    <p>⭐ 4.8 (230 đánh giá) | 🕒 4 ngày 3 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.8 (230 đánh giá) | <i class="fa-regular fa-clock"></i> 4 ngày 3 đêm</p>
                     <div class="tour-bottom">
                         <strong>3.100.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -232,7 +226,7 @@
                 </div>
                 <div class="tour-info">
                     <h3>Hội An - Phố cổ</h3>
-                    <p>⭐ 4.9 (350 đánh giá) | 🕒 2 ngày 1 đêm</p>
+                    <p><i class="fa-solid fa-star"></i> 4.9 (350 đánh giá) | <i class="fa-regular fa-clock"></i> 2 ngày 1 đêm</p>
                     <div class="tour-bottom">
                         <strong>1.900.000đ</strong>
                         <button>Xem chi tiết</button>
@@ -247,7 +241,7 @@
 <!-- BENEFITS -->
 <section class="benefits">
     <div class="benefit">
-        <span>✈</span>
+        <span><i class="fa-solid fa-plane-departure"></i></span>
         <div>
             <h3>Đặt tour dễ dàng</h3>
             <p>Chỉ vài bước đơn giản</p>
@@ -255,7 +249,7 @@
     </div>
 
     <div class="benefit">
-        <span>♢</span>
+        <span><i class="fa-solid fa-shield-halved"></i></span>
         <div>
             <h3>Thanh toán an toàn</h3>
             <p>Bảo mật tuyệt đối</p>
@@ -263,7 +257,7 @@
     </div>
 
     <div class="benefit">
-        <span>🎧</span>
+        <span><i class="fa-solid fa-headset"></i></span>
         <div>
             <h3>Hỗ trợ 24/7</h3>
             <p>Luôn đồng hành cùng bạn</p>
@@ -271,7 +265,7 @@
     </div>
 
     <div class="benefit">
-        <span>🎁</span>
+        <span><i class="fa-solid fa-gift"></i></span>
         <div>
             <h3>Nhiều ưu đãi hấp dẫn</h3>
             <p>Tiết kiệm hơn mỗi chuyến đi</p>
@@ -282,12 +276,12 @@
 <!-- FOOTER -->
 <footer>
     <div class="footer-logo">
-        <h2>✈ Travel<span>Go</span></h2>
+        <h2><i class="fa-solid fa-plane"></i> Travel<span>Go</span></h2>
         <p>Đồng hành cùng bạn trên mọi hành trình!</p>
     </div>
 
     <div class="footer-item">
-        <span>☎</span>
+        <span><i class="fa-solid fa-phone"></i></span>
         <div>
             <h4>Hotline</h4>
             <p>1900 1234</p>
@@ -295,7 +289,7 @@
     </div>
 
     <div class="footer-item">
-        <span>✉</span>
+        <span><i class="fa-regular fa-envelope"></i></span>
         <div>
             <h4>Email</h4>
             <p>hello@travelgo.vn</p>
@@ -303,7 +297,7 @@
     </div>
 
     <div class="footer-item">
-        <span>◎</span>
+        <span><i class="fa-solid fa-location-dot"></i></span>
         <div>
             <h4>Địa chỉ</h4>
             <p>123 Nguyễn Văn Cừ, Hà Nội</p>
@@ -312,7 +306,11 @@
 
     <div class="social">
         <h4>Kết nối chúng tôi</h4>
-        <p>🔵 Facebook　🔴 YouTube　📷 Instagram</p>
+        <p>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </p>
     </div>
 
     <div class="newsletter">

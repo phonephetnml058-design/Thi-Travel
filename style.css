@@ -378,13 +378,14 @@ body {
     color: #f28b24;
 }
 
-/* INTERNATIONAL */
 .international-section {
     padding-top: 5px;
     padding-bottom: 12px;
 }
+.international-section .section-heading h2 {
+    font-family: "Times New Roman", serif;
+}
 
-/* BENEFITS */
 .benefits {
     margin: 12px 20px;
     padding: 17px 15px;
@@ -409,13 +410,13 @@ body {
 }
 
 .benefit h3 {
-    font-family: Georgia, serif;
+    font-family: "Times New Roman", serif;
     font-size: 15px;
     margin-bottom: 5px;
 }
 
 .benefit p {
-    font-family: Georgia, serif;
+    font-family: "Time New Roman", serif;
     font-size: 13px;
     color: #444;
 }
@@ -500,7 +501,6 @@ body {
     font-size: 11px;
 }
 
-/* RESPONSIVE */
 @media (max-width: 1000px) {
 
     .header {
